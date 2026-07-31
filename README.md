@@ -39,7 +39,7 @@ Além da atuação técnica, fundei a **Mentoria DZTI**, voltada a profissionais
 
 Se você quer sair da estagnação e ter clareza sobre os próximos passos da sua carreira, me manda uma mensagem — te explico como a mentoria pode ajudar.
 
-🎯 Fazemos um **diagnóstico de carreira gratuito** para entender a melhor forma de te ajudar, além de explicar como funciona a mentoria individual. No fim da página tem um formulário e, ao concluir, você já agenda a chamada: [Diagnóstico de carreira gratuito](https://destravati.my.canva.site/alanarocha)
+🎯 Fazemos um **diagnóstico de carreira gratuito** para entender a melhor forma de te ajudar, além de explicar como funciona a mentoria individual. No fim da página tem um formulário e, ao concluir, você já agenda a chamada: [Diagnóstico de carreira gratuito](https://mentoriadzti.com.br/)
 
 📫 [LinkedIn](https://www.linkedin.com/in/alana-sarah-rocha/) · alanasarah01@gmail.com
 
@@ -74,6 +74,6 @@ Beyond my technical work, I founded **Mentoria DZTI**, focused on professionals 
 
 If you're ready to move past stagnation and get clarity on your next career step, send me a message — I'll walk you through how the mentorship can help.
 
-🎯 We offer a **free career diagnostic** to understand the best way to help you, and to walk you through how the 1:1 mentorship works. At the end of the page there's a form, and once you fill it out you can book the call directly: [Free career diagnostic](https://destravati.my.canva.site/alanarocha)
+🎯 We offer a **free career diagnostic** to understand the best way to help you, and to walk you through how the 1:1 mentorship works. At the end of the page there's a form, and once you fill it out you can book the call directly: [Free career diagnostic](https://mentoriadzti.com.br/)
 
 📫 [LinkedIn](https://www.linkedin.com/in/alana-sarah-rocha/) · alanasarah01@gmail.com

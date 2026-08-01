@@ -33,6 +33,17 @@ Atuo de ponta a ponta — da definição da arquitetura até pipelines confiáve
 
 Mais do que dominar ferramentas, meu diferencial é traduzir problemas de negócio em soluções de engenharia — construindo sistemas escaláveis, confiáveis e feitos para durar.
 
+### 💼 Projetos em destaque
+
+- **[Projeto-Postgres](https://github.com/alanasarah01/Projeto-Postgres)** — Apostila prática de SQL do zero com PostgreSQL e DBeaver, dividida em módulos progressivos.
+- **[dw_with_dbt](https://github.com/alanasarah01/dw_with_dbt)** — Pipeline de dados com extração via API (yfinance), transformação em dbt e visualização em Streamlit.
+- **[Database_Architecture](https://github.com/alanasarah01/Database_Architecture)** — Arquitetura de banco de dados MongoDB Atlas para um e-commerce.
+- **[web_scrapping](https://github.com/alanasarah01/web_scrapping)** — Web scraping com Selenium para coletar dados históricos do petróleo Brent.
+- **[SQL_TESTS](https://github.com/alanasarah01/SQL_TESTS)** — Exercícios práticos de SQL com SQLite3 e pandas.
+- **[aprendizado_maquinas](https://github.com/alanasarah01/aprendizado_maquinas)** — Exercícios de machine learning do mestrado.
+- **[TCC---Atividade-1](https://github.com/alanasarah01/TCC---Atividade-1)** — Exercício acadêmico de regressão linear (mínimos quadrados).
+- **[Atividade-2---TCC](https://github.com/alanasarah01/Atividade-2---TCC)** — Identificação de sistemas aplicada a um amplificador de potência via mínimos quadrados.
+
 ### 🚀 Quer crescer na área de dados?
 
 Além da atuação técnica, fundei a **Mentoria DZTI**, voltada a profissionais que querem entrar ou se reposicionar na área de dados: construir projetos com padrão de mercado e se preparar para oportunidades internacionais.
@@ -67,6 +78,17 @@ I work end-to-end — from architecture definition to reliable pipelines in prod
 ### How I work
 
 More than tools, my edge is translating business problems into engineering solutions — building systems that are scalable, reliable, and built to last.
+
+### 💼 Featured projects
+
+- **[Projeto-Postgres](https://github.com/alanasarah01/Projeto-Postgres)** — Hands-on SQL-from-scratch guide using PostgreSQL and DBeaver, organized into progressive modules.
+- **[dw_with_dbt](https://github.com/alanasarah01/dw_with_dbt)** — Data pipeline with API extraction (yfinance), dbt transformations, and a Streamlit visualization layer.
+- **[Database_Architecture](https://github.com/alanasarah01/Database_Architecture)** — MongoDB Atlas database architecture designed for an e-commerce use case.
+- **[web_scrapping](https://github.com/alanasarah01/web_scrapping)** — Selenium-based web scraper collecting historical Brent oil price data.
+- **[SQL_TESTS](https://github.com/alanasarah01/SQL_TESTS)** — Practical SQL exercises using SQLite3 and pandas.
+- **[aprendizado_maquinas](https://github.com/alanasarah01/aprendizado_maquinas)** — Machine learning exercises from my master's coursework.
+- **[TCC---Atividade-1](https://github.com/alanasarah01/TCC---Atividade-1)** — Academic exercise on linear regression (least squares).
+- **[Atividade-2---TCC](https://github.com/alanasarah01/Atividade-2---TCC)** — System identification applied to a power amplifier via least squares.
 
 ### 🚀 Want to grow in data?
 
